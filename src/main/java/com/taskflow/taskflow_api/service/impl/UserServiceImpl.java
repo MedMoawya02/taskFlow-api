@@ -100,7 +100,7 @@ public class UserServiceImpl implements UserService {
     public void deactive(Long id) {
         User user=findOrThrow(id);
         user.setActive(false);
-        userRepository.save(user)
+        userRepository.save(user);
     }
 
     //trouver user
