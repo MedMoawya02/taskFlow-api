@@ -15,7 +15,7 @@ public interface UserService {
     UserResponse getById(Long id);
     UserResponse getByEmail(String email);
     List<UserResponse> findAll();
-    UserResponse updateProfile(UpdateProfileRequest req);
+    UserResponse updateProfile(Long id,UpdateProfileRequest req);
     void changePassword(Long id, ChangePasswordRequest req);
     void deactive(Long id);
 }
